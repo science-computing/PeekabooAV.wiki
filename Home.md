@@ -1,0 +1,21 @@
+## Welcome to the PeekabooAV wiki! ##
+
+Peekaboo Extended Email Attachment Behavior Observation Owl
+
+* PeekabooAV is an Anti Virus software
+* It gets email attachments from AMaViSd, checks them, uses Cuckoo for behavioral checks, and evaluates and rates fully automatic
+* PeekabooAV is written in Python, multi-threaded, scalable, has a very powerful ruleset, and is easy to extend and personalize
+* It is able to detect: malware by its behavior, exploitation of zero days, and targeted attacks
+ 
+For news and announcements follow us on twitter [@peekabooAV](https://twitter.com/peekabooav).
+
+### Developers ###
+
+* Felix Bauer
+* Sebastian Deiss
+* Christoph Herrmann
+
+
+## Conference Presentations ##
+
+* 23-May-2017: Secure Linux Administration Conference (SLAC), "Der Cuckoo Sandbox-Scanner für Amavis - OpenSource Verhaltensanalyse von E-Mail-Anhängen" by Felix Bauer and Christoph Herrmann [\[PDF\]](https://www.heinlein-support.de/sites/default/files/slac2017_Cuckoo-Sandbox-Scanner-fuer-Amavis.pdf).
