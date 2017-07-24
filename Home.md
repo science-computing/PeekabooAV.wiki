@@ -19,3 +19,5 @@ For news and announcements follow us on twitter [@peekabooAV](https://twitter.co
 ## Conference Presentations ##
 
 * 23-May-2017: Secure Linux Administration Conference (SLAC), "Der Cuckoo Sandbox-Scanner für Amavis - OpenSource Verhaltensanalyse von E-Mail-Anhängen" by Felix Bauer and Christoph Herrmann [\[PDF\]](https://www.heinlein-support.de/sites/default/files/slac2017_Cuckoo-Sandbox-Scanner-fuer-Amavis.pdf).
+
+ * 29-Sep-2016: science + computing ag Tech Talk, "Verhaltensanalyse von E-Mail-Schädlingen - Potentielle Schädlinge in der Sandbox untersuchen" by Felix Bauer  [\[Video\]](https://www.youtube.com/watch?v=Ofs9hTZCX_4).
