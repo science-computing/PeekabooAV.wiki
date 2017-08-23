@@ -18,8 +18,8 @@ For news and announcements follow us on twitter [@peekabooAV](https://twitter.co
 
 ## Conference Presentations ##
 
-* 24-Jun-2017: [TÜBIX](http://www.tuebix.org/), "PeekabooAV" by Felix Bauer [\[Audio\]](https://github.com/tuebix/tuebix-downloads-2017/blob/master/tuebix-2017-felix-bauer-peekabooav.ogg) and [\[PDF\]](https://github.com/tuebix/tuebix-downloads-2017/blob/master/tuebix-2017-felix-bauer-peekabooav.pdf).
+* 24-Jun-2017: [TÜBIX](http://www.tuebix.org/), "PeekabooAV" by Felix Bauer [\[PDF\]](https://github.com/tuebix/tuebix-downloads-2017/blob/master/tuebix-2017-felix-bauer-peekabooav.pdf) [\[Audio\]](https://github.com/tuebix/tuebix-downloads-2017/blob/master/tuebix-2017-felix-bauer-peekabooav.ogg).
 
 * 23-May-2017: Secure Linux Administration Conference (SLAC), "Der Cuckoo Sandbox-Scanner für Amavis - OpenSource Verhaltensanalyse von E-Mail-Anhängen" by Felix Bauer and Christoph Herrmann [\[PDF\]](https://www.heinlein-support.de/sites/default/files/slac2017_Cuckoo-Sandbox-Scanner-fuer-Amavis.pdf).
 
- * 29-Sep-2016: science + computing ag Tech Talk, "Verhaltensanalyse von E-Mail-Schädlingen - Potentielle Schädlinge in der Sandbox untersuchen" by Felix Bauer  [\[Video\]](https://www.youtube.com/watch?v=Ofs9hTZCX_4).
+ * 29-Sep-2016: science + computing ag Tech Talk, "Verhaltensanalyse von E-Mail-Schädlingen - Potentielle Schädlinge in der Sandbox untersuchen" by Felix Bauer  [\[PDF\]](http://images.dialogue.atos.net/Web/ATOSINTERNATIONALSAS/%7B329b4df4-946e-49f8-8c9a-b74b6a27a39a%7D_peekaboo-atos20170530.pdf) [\[Video\]](https://www.youtube.com/watch?v=Ofs9hTZCX_4).
