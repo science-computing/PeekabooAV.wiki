@@ -6,7 +6,7 @@ Peekaboo Extended Email Attachment Behavior Observation Owl
 * It gets email attachments from AMaViSd, checks them, uses Cuckoo for behavioral checks, and evaluates and rates fully automatic
 * PeekabooAV is written in Python, multi-threaded, scalable, has a very powerful ruleset, and is easy to extend and personalize
 * It is able to detect: malware by its behavior, exploitation of zero days, and targeted attacks
-* If you want to use the wonderful installer Felix wrote, check out the [PeekabooAV-Installer](https://github.com/scVENUS/PeekabooAV-Installer)
+* If you want to use the wonderful installer Felix wrote, check out [PeekabooAV-Installer](https://github.com/scVENUS/PeekabooAV-Installer)
  
 For news and announcements follow us on twitter [@peekabooAV](https://twitter.com/peekabooav).
 
@@ -21,7 +21,7 @@ For news and announcements follow us on twitter [@peekabooAV](https://twitter.co
 
 ## Conference Presentations ##
 
-* 24-Oct-2017 PeekabooAV – Open Source Antivirus mit Verhaltensanalyse by Felix Bauer, Vortrag im Rahmen des Studium Generale an der Fakultät für IT-Sicherheit der Hochschule Aalen
+* 24-Oct-2017: PeekabooAV – Open Source Antivirus mit Verhaltensanalyse by Felix Bauer, Vortrag im Rahmen des Studium Generale an der Fakultät für IT-Sicherheit der Hochschule Aalen https://its.informatik.htw-aalen.de/wp/
 
 * 24-Jun-2017: [TÜBIX](http://www.tuebix.org/), "PeekabooAV" by Felix Bauer [\[PDF\]](https://github.com/tuebix/tuebix-downloads-2017/blob/master/tuebix-2017-felix-bauer-peekabooav.pdf) [\[Audio\]](https://github.com/tuebix/tuebix-downloads-2017/blob/master/tuebix-2017-felix-bauer-peekabooav.ogg).
 
