@@ -16,7 +16,11 @@ For news and announcements follow us on twitter [@peekabooAV](https://twitter.co
 * Christoph Herrmann
 
 
+
+
 ## Conference Presentations ##
+
+* hs-aalen.de Vortrag im Rahmen des Studium Generale
 
 * 24-Jun-2017: [TÜBIX](http://www.tuebix.org/), "PeekabooAV" by Felix Bauer [\[PDF\]](https://github.com/tuebix/tuebix-downloads-2017/blob/master/tuebix-2017-felix-bauer-peekabooav.pdf) [\[Audio\]](https://github.com/tuebix/tuebix-downloads-2017/blob/master/tuebix-2017-felix-bauer-peekabooav.ogg).
 
