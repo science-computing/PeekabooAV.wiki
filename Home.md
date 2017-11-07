@@ -3,7 +3,7 @@
 Peekaboo Extended Email Attachment Behavior Observation Owl
 
 * PeekabooAV is an Anti Virus software
-* It gets email attachments from AMaViSd, checks them, uses Cuckoo for behavioral checks, and evaluates and rates fully automatic, see [Sample-Lifecycle](Sample-Lifecycle)
+* It gets email attachments from AMaViSd, checks them, uses Cuckoo for behavioral checks, and evaluates and rates fully automatic, see [Sample Lifecycle](Sample-Lifecycle)
 * PeekabooAV is written in Python, multi-threaded, scalable, has a very powerful ruleset, and is easy to extend and personalize
 * It is able to detect: malware by its behavior, exploitation of zero days, and targeted attacks
 * For a server setup see [Server Concept](Server-Concept)
