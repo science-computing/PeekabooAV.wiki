@@ -22,7 +22,7 @@ For news and announcements follow us on twitter [@peekabooAV](https://twitter.co
 
 ## Conference Presentations ##
 
-* 24-Oct-2017: PeekabooAV – Open Source Antivirus mit Verhaltensanalyse by Felix Bauer, Vortrag im Rahmen des Studium Generale an der Fakultät für IT-Sicherheit der Hochschule Aalen https://its.informatik.htw-aalen.de/wp/
+* 24-Oct-2017: PeekabooAV – Open Source Antivirus mit Verhaltensanalyse by Felix Bauer, Vortrag im Rahmen des Studium Generale an der Fakultät für IT-Sicherheit der Hochschule Aalen https://its.informatik.htw-aalen.de/wp/, PDF der Folien s. http://goo.gl/otS6rr, Screencast (coming up)
 
 * 24-Jun-2017: [TÜBIX](http://www.tuebix.org/), "PeekabooAV" by Felix Bauer [\[PDF\]](https://github.com/tuebix/tuebix-downloads-2017/blob/master/tuebix-2017-felix-bauer-peekabooav.pdf) [\[Audio\]](https://github.com/tuebix/tuebix-downloads-2017/blob/master/tuebix-2017-felix-bauer-peekabooav.ogg).
 
