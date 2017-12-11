@@ -17,12 +17,14 @@ For news and announcements follow us on twitter [@peekabooAV](https://twitter.co
 * Sebastian Deiss
 * Christoph Herrmann
 
+## Awards ##
 
+* [\[Sonder-OSBAR – Public Sector 2017\]](http://osb-alliance.de/news/osbar-gewinner-2017-ausgezeichnet
 
 
 ## Conference Presentations ##
 
-* 24-Oct-2017: PeekabooAV – Open Source Antivirus mit Verhaltensanalyse by Felix Bauer, Vortrag im Rahmen des Studium Generale an der Fakultät für IT-Sicherheit der Hochschule Aalen https://its.informatik.htw-aalen.de/wp/, PDF der Folien s. http://goo.gl/otS6rr, Screencast (coming up)
+* 24-Oct-2017: PeekabooAV – Open Source Antivirus mit Verhaltensanalyse by Felix Bauer, Vortrag im Rahmen des Studium Generale an der Fakultät für IT-Sicherheit der Hochschule Aalen https://its.informatik.htw-aalen.de/wp/, [\[PDF\]]( http://goo.gl/otS6rr), [\[Video\]](https://www.youtube.com/watch?v=Vjd1JeACz70).
 
 * 24-Jun-2017: [TÜBIX](http://www.tuebix.org/), "PeekabooAV" by Felix Bauer [\[PDF\]](https://github.com/tuebix/tuebix-downloads-2017/blob/master/tuebix-2017-felix-bauer-peekabooav.pdf) [\[Audio\]](https://github.com/tuebix/tuebix-downloads-2017/blob/master/tuebix-2017-felix-bauer-peekabooav.ogg).
 
