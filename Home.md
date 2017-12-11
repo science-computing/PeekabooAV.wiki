@@ -19,7 +19,7 @@ For news and announcements follow us on twitter [@peekabooAV](https://twitter.co
 
 ## Awards ##
 
-* [\[Sonder-OSBAR – Public Sector 2017\]](http://osb-alliance.de/news/osbar-gewinner-2017-ausgezeichnet)
+* [Sonder-OSBAR – Public Sector 2017](http://osb-alliance.de/news/osbar-gewinner-2017-ausgezeichnet)
 
 
 ## Conference Presentations ##
