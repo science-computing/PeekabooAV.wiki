@@ -22,8 +22,9 @@ For news and announcements follow us on twitter [@peekabooAV](https://twitter.co
 
 * [Sonder-OSBAR – Public Sector 2017](http://osb-alliance.de/news/osbar-gewinner-2017-ausgezeichnet)
 
-
 ## Conference Presentations ##
+
+* 13-Nov-2017: Slides also available in English now: [PeekabooAV - Open Source Antivirus with Behaviour Analysis](http://images.dialogue.atos.net/Web/ATOSINTERNATIONALSAS/{7d6c8785-2901-481e-9403-a6bea461f5be}_Bauer_Deiss_Herrmann-PeekabooAV-Open_Source_Antivirus_with_Behaviour_analysis20171213.pdf)
 
 * 24-Oct-2017: PeekabooAV – Open Source Antivirus mit Verhaltensanalyse by Felix Bauer, Vortrag im Rahmen des Studium Generale an der Fakultät für IT-Sicherheit der Hochschule Aalen https://its.informatik.htw-aalen.de/wp/, [\[PDF\]]( http://goo.gl/otS6rr), [\[Video\]](https://www.youtube.com/watch?v=Vjd1JeACz70).
 
