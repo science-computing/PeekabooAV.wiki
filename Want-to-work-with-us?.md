@@ -17,10 +17,4 @@ detected. To successfully scan and detect your samples you  must:
 * virtual machines
 * programming in Python
 
-### Links
-
-* https://www.cuckoosandbox.org/
-* https://www.exploit-db.com/
-* https://www.metasploit.com/
-
 ![](https://github.com/scVENUS/PeekabooAV/wiki/PeekabooAV_Want_to_know_Malware.png)
