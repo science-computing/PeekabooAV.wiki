@@ -14,15 +14,15 @@ For news and announcements follow us on twitter [@peekabooAV](https://twitter.co
 
 ### Developers ###
 
-* Felix Bauer
-* Sebastian Deiss
-* Christoph Herrmann
+Felix Bauer, Sebastian Deiss, Christoph Herrmann
 
 ## Awards ##
 
 * [Sonder-OSBAR – Public Sector 2017](http://osb-alliance.de/news/osbar-gewinner-2017-ausgezeichnet)
 
 ## Conference Presentations ##
+
+* 30-Dec-2017: 34C3 (34. Chaos Communication Congress), [PeekbooAV Lightning Talk](https://events.ccc.de/congress/2017/wiki/index.php/Lightning:PeekabooAV) by Felix Bauer
 
 * 13-Nov-2017: Slides also available in English now: [PeekabooAV - Open Source Antivirus with Behaviour Analysis](http://images.dialogue.atos.net/Web/ATOSINTERNATIONALSAS/{7d6c8785-2901-481e-9403-a6bea461f5be}_Bauer_Deiss_Herrmann-PeekabooAV-Open_Source_Antivirus_with_Behaviour_analysis20171213.pdf)
 
