@@ -11,10 +11,18 @@ detected. To successfully scan and detect your samples you  must:
 * define and test rules
 * if needed, add new modules that gather the information required to identify malware as harmful
 
+### Work with us
+* online
+* in Tübingen and Munich (Germany)
+
 ###  You need Experience with
 
 * linux command line interface
 * virtual machines
 * programming in Python
+
+### Contact
+* Felix Bauer, felix.bauer@atos.net
+* Sebastian Deiss, sebastian.deiss@atos.net
 
 ![](https://github.com/scVENUS/PeekabooAV/wiki/PeekabooAV_Want_to_know_Malware.png)
