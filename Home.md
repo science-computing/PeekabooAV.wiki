@@ -20,6 +20,11 @@ Felix Bauer, Sebastian Deiss, Christoph Herrmann
 
 * [Sonder-OSBAR – Public Sector 2017](http://osb-alliance.de/news/osbar-gewinner-2017-ausgezeichnet)
 
+## Dissertations / Academic work ##
+
+* Schmid, Nonnenmann (2018) - Evaluierung und Erweiterung von PeekabooAV zur Detektierung von Malware in E-Mail
+* Stucki (2018) - IPA Proof of Concept (PoC) Mail-Security Gateway mit Verhaltensanalyse von Mailanhängen mittels Sandboxing
+
 ## Conference Presentations ##
 
 * May 2018: [PeekabooAV Lightning Talk](https://youtu.be/F8Foes8pHjU) by Felix Bauer, Securi-Tay 2018 (https://2018.securi-tay.co.uk/) 
