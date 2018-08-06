@@ -27,7 +27,9 @@ Felix Bauer, Sebastian Deiss, Christoph Herrmann
 
 ## Conference Presentations ##
 
-* May 2018: [PeekabooAV Lightning Talk](https://youtu.be/F8Foes8pHjU) by Felix Bauer, Securi-Tay 2018 (https://2018.securi-tay.co.uk/) 
+* 09-Jun-2018: [PeekabooAV - Nightmares and Fairytales](https://www.tuebix.org/2018/programm/felix-bauer-peekabooav/) by Felix Bauer
+
+* 19-May-2018: [PeekabooAV Lightning Talk](https://youtu.be/F8Foes8pHjU) by Felix Bauer, Securi-Tay 2018 (https://2018.securi-tay.co.uk/) 
 
 * 30-Dec-2017: 34C3 (34. Chaos Communication Congress), [PeekabooAV Lightning Talk](https://events.ccc.de/congress/2017/wiki/index.php/Lightning:PeekabooAV) by Felix Bauer
 
