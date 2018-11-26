@@ -13,7 +13,7 @@ detected. To successfully scan and detect your samples you  must:
 
 ### Work with us
 * online
-* in Tübingen and Munich (Germany)
+* in Tübingen, Berlin and Munich (Germany)
 
 ###  You need Experience with
 
@@ -23,6 +23,5 @@ detected. To successfully scan and detect your samples you  must:
 
 ### Contact
 * Felix Bauer, felix.bauer@atos.net
-* Sebastian Deiss, sebastian.deiss@atos.net
 
 ![](https://github.com/scVENUS/PeekabooAV/wiki/PeekabooAV_Want_to_know_Malware.png)
