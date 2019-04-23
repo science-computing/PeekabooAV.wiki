@@ -1,6 +1,4 @@
-# How to make a release
-
-## git
+# git
 - Resolve all issues associated with the [milestone](https://github.com/scVENUS/PeekabooAV/milestones)
 - Merge all [pull requests](https://github.com/scVENUS/PeekabooAV/pulls) associated with the milestone into master
 - Create a feature branch in a forked repo for the new release and on that branch:
@@ -15,7 +13,7 @@
 
 Note: Don't forget to update the PeekaooAV submodule of https://github.com/scVENUS/PeekabooAV-Installer to reference the new release.
 
-## PyPi Upload
+# PyPi Upload
 
 - check out the release tag
 - clean the workspace
