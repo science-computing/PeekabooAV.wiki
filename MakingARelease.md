@@ -13,7 +13,7 @@
 - Close the milestone of the current release
 - Potentially create a new milestone for the next release
 
-Note: Don't forget to update the PeekaooAV submodule of scVENUS/PeekabooAV-Installer to reference the new release.
+Note: Don't forget to update the PeekaooAV submodule of https://github.com/scVENUS/PeekabooAV-Installer to reference the new release.
 
 ## PyPi Upload
 
