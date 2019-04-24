@@ -11,7 +11,7 @@
    - Tag the new state of `master` with the release number, e.g. `v1.7`
    - push the new branch: `git push --all`
    - push the new tag: `git push --tag`
-- Add the relevant change log entries to the release info on GitHub
+- Add the relevant change log entries to the release info on GitHub by drafting a new release as per https://help.github.com/en/articles/creating-releases, select the release's git tag as base
 - Close the milestone of the current release
 - Potentially create a new milestone for the next release
 
