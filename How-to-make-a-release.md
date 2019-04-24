@@ -8,6 +8,8 @@
 - On the main GitHub repo:
    - Create a new release branch named after the version (e.g. `1.7`) in anticipation of hot fixes for that release later on
    - Tag the new state of `master` with the release number, e.g. `v1.7`
+   - push the new branch: `git push --all`
+   - push the new tag: `git push --tag`
 - Close the milestone of the current release
 - Potentially create a new milestone for the next release
 
