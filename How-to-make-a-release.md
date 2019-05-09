@@ -8,7 +8,15 @@
 - Open and merge a pull request to merge the release changes into master
 - On the main GitHub repo:
    - Create a new release branch named after the version (e.g. `1.7`) in anticipation of hot fixes for that release later on
-   - Tag the new state of `master` with the release number, e.g. `v1.7`
+   - Tag the new state of `master` with the release number and a message (annotated tag),
+     e.g. `v1.7` and `Release 1.7`: `git tag -a 'Release 1.7' v1.7`
+
+     The latter is necessary to make places where `git describe` is used correctly show
+     the relation to the last release, i.e. `v1.7` instead of `v1.6.1-204-g911ebe0`.
+     `git submodule` is one such place, scripts extracting exactly this information might be another.
+
+     TODO: Signed tags are implicitly annotated tags and switching to signed releases would
+     be a good thing to do [tm] in itself.
    - push the new branch: `git push --all`
    - push the new tag: `git push --tags`
 - Add the relevant change log entries to the release info on GitHub by drafting a new release as per https://help.github.com/en/articles/creating-releases, select the release's git tag as base
