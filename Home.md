@@ -22,6 +22,7 @@ Felix Bauer, Sebastian Deiss, Christoph Herrmann
 
 ## Dissertations / Academic work ##
 
+* Fischer (2019) - Erweiterung eines Open-Source-Projektes aus dem IT-Security- und Malware-Bereich
 * Schmid, Nonnenmann (2018) - Evaluierung und Erweiterung von PeekabooAV zur Detektierung von Malware in E-Mail
 * Stucki (2018) - IPA Proof of Concept (PoC) Mail-Security Gateway mit Verhaltensanalyse von Mailanhängen mittels Sandboxing
 
