@@ -28,6 +28,8 @@ Felix Bauer, Sebastian Deiss, Christoph Herrmann
 
 ## Conference Presentations ##
 
+* 06-Jul-2019: [TÜBIX](http://www.tuebix.org/), [PeekabooAV - der Weg zu Version 2.0](https://www.tuebix.org/2019/programm/felix-bauer-peekabooav-der-weg-zu-version-2.0/) by Felix Bauer [\[PDF\]](https://github.com/tuebix/tuebix-downloads-2019/blob/master/tuebix-2019-felix-bauer-peekabooav-der-weg-zu-version-2.0.pdf).
+
 * 28-May-2019: Secure Linux Administration Conference (SLAC), ["PeekabooAV: vom PoC zur Anwendung" by Christoph Herrmann](https://www.heinlein-support.de/slac/2019/vortrag/peekabooav).
 
 * 09-Jun-2018: [PeekabooAV - Nightmares and Fairytales](https://www.tuebix.org/2018/programm/felix-bauer-peekabooav/) by Felix Bauer
