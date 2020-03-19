@@ -9,7 +9,7 @@
 - On the main GitHub repo:
    - Create a new release branch named after the version (e.g. `1.7`) in anticipation of hot fixes for that release later on
    - Tag the new state of `master` with the release number and a message (annotated tag),
-     e.g. `v1.7` and `Release 1.7`: `git tag -a 'Release 1.7' v1.7`
+     e.g. `v1.7` and `Release 1.7`: `git tag -a -m 'Release 1.7' v1.7`
 
      The latter is necessary to make places where `git describe` is used correctly show
      the relation to the last release, i.e. `v1.7` instead of `v1.6.1-204-g911ebe0`.
