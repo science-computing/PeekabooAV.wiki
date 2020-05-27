@@ -8,6 +8,7 @@ Peekaboo Extended Email Attachment Behavior Observation Owl
 * It is able to detect: malware by its behavior, exploitation of zero days, and targeted attacks
 * For a server setup see [Server Concept](Server-Concept)
 * If you want to use the wonderful installer Felix wrote, check out [PeekabooAV-Installer](https://github.com/scVENUS/PeekabooAV-Installer)
+* Create your own rules with these [steps to develop a new rule](Ruleset)
 * [Want to work with us?](Want-to-work-with-us%3F)
  
 For news and announcements follow us on twitter [@peekabooAV](https://twitter.com/peekabooav).
