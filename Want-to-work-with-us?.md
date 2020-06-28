@@ -6,12 +6,13 @@ Are you interested in getting to know PeekabooAV and expand its abilities? E.g.
 
 Design dummy malware that behaves like malware but doesn't do any
 damage and relate it to real malware that needs to be analysed and
-detected. To successfully scan and detect your samples you  must:
+detected. To successfully scan and detect your samples you must:
 * install a PeekabooAV system
+* if needed, add new modules and analysers that gather the information required to identify malware as harmful
 * define and test rules
-* if needed, add new modules that gather the information required to identify malware as harmful
 
 ### Work with us
+
 * online
 * in Tübingen, Berlin and Munich (Germany)
 
@@ -22,6 +23,7 @@ detected. To successfully scan and detect your samples you  must:
 * programming in Python
 
 ### Contact
+
 * Felix Bauer, felix.bauer@atos.net
 
 ![](https://github.com/scVENUS/PeekabooAV/wiki/PeekabooAV_Want_to_know_Malware.png)
