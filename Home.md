@@ -23,6 +23,7 @@ Felix Bauer, Sebastian Deiss, Christoph Herrmann
 
 ## Dissertations / Academic work ##
 
+* Hegele (2020) - Härtung des Linux-Betriebssystems
 * Barkhüser, Höldin (2020) - Office Malware Triage
 * Geistler, Rauschke (2020) - Open-Source-Projekt PeekabooAV Regelwerkserstellung und Optimierung
 * Fischer (2019) - Erweiterung eines Open-Source-Projektes aus dem IT-Security- und Malware-Bereich
