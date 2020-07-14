@@ -23,6 +23,9 @@ Felix Bauer, Sebastian Deiss, Christoph Herrmann
 
 ## Dissertations / Academic work ##
 
+* Dettmann (2020) - Angriffe mit Windows Management Instrumentation
+* Faiß, Riethmüller (2020) - Living off the Land: Angriffe auf Microsoft Windows
+* Burkowitz (2020) - Signature Examination of Malware detection Sandboxes
 * Hegele (2020) - Härtung des Linux-Betriebssystems
 * Barkhüser, Höldin (2020) - Office Malware Triage
 * Geistler, Rauschke (2020) - Open-Source-Projekt PeekabooAV Regelwerkserstellung und Optimierung
