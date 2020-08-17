@@ -1,6 +1,6 @@
 Here are collected some random tidbits when running Peekaboo atop Proxmox.
 
-## Network bridging, switching and sniffing
+# Network bridging, switching and sniffing
 
 By default, network bridges in Linux behave as switches,
 i.e. forward traffic only to those member interfaces which need to see it as part of ongoing communication.
