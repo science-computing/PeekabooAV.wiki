@@ -1,5 +1,3 @@
-# Proxmox
-
 Here are collected some random tidbits when running Peekaboo atop Proxmox.
 
 ## Network bridging, switching and sniffing
