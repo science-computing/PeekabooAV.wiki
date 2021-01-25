@@ -23,6 +23,7 @@ Felix Bauer, Sebastian Deiss, Christoph Herrmann
 
 ## Dissertations / Academic work ##
 
+* Bühler, Widmayer (2021) - Security Scan verschlüsselter E-Mail-Anhänge anhand aus dem Mailtext generierter Wortlisten
 * Dettmann (2020) - Angriffe mit Windows Management Instrumentation
 * Faiß, Riethmüller (2020) - Living off the Land: Angriffe auf Microsoft Windows
 * Burkowitz (2020) - Signature Examination of Malware detection Sandboxes
