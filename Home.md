@@ -2,14 +2,26 @@
 
 Peekaboo Extended Email Attachment Behavior Observation Owl
 
-* PeekabooAV is an Anti Virus software
+The administration and development documentation is contained in the code repository:
+
+* [Index](https://github.com/scVENUS/PeekabooAV/blob/master/docs/source/index.rst)
+* [Configuration](https://github.com/scVENUS/PeekabooAV/blob/master/docs/source/config.rst)
+* [Development](https://github.com/scVENUS/PeekabooAV/blob/master/docs/source/development.rst)
+* [Installation](https://github.com/scVENUS/PeekabooAV/blob/master/docs/source/install.rst)
+* [Translation](https://github.com/scVENUS/PeekabooAV/blob/master/docs/source/l18n.rst)
+* [Ruleset](https://github.com/scVENUS/PeekabooAV/blob/master/docs/source/ruleset.rst)
+* ...
+
+Here we host the more abstract view on the concept:
+
+* PeekabooAV is an Anti Virus software. For a server setup see [Server Concept](Server-Concept)
 * It gets email attachments from AMaViSd, checks them, uses Cuckoo for behavioral checks, and evaluates and rates fully automatic, see [Sample Lifecycle](Sample-Lifecycle)
 * PeekabooAV is written in Python, multi-threaded, scalable, has a very powerful ruleset, and is easy to extend and personalize
 * It is able to detect: malware by its behavior, exploitation of zero days, and targeted attacks
-* For a server setup see [Server Concept](Server-Concept)
+* Tidbits when running Peekaboo atop [Proxmox](Proxmox)
 * If you want to use the wonderful installer Felix wrote, check out [PeekabooAV-Installer](https://github.com/scVENUS/PeekabooAV-Installer)
 * Create your own rules with these [steps to develop a new rule](Ruleset)
-* [Want to work with us?](Want-to-work-with-us%3F)
+* We are looking for talented and passionate people - [Want to work with us?](Want-to-work-with-us%3F)
  
 For news and announcements follow us on twitter [@peekabooAV](https://twitter.com/peekabooav).
 
