@@ -22,6 +22,7 @@
 - Add the relevant change log entries to the release info on GitHub by drafting a new release as per https://help.github.com/en/articles/creating-releases, select the release's git tag as base
 - Close the milestone of the current release
 - Potentially create a new milestone for the next release
+- Add a new weekly cron job for the new release branch in Travis so we spot regressions caused by changes in external dependencies.
 
 # PyPi Upload
 
