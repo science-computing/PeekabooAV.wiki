@@ -29,6 +29,7 @@
 - Check out the release tag
 - Clean the workspace
 - Create a source distribution with `setup.py sdist`
+- Test function with Installer using devpi (https://github.com/scVENUS/PeekabooAV/blob/master/docs/source/development.rst#testing-pypi-interaction)
 - Upload to PyPi using twine
 
 ```
