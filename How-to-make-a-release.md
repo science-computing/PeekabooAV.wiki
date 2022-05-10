@@ -43,3 +43,19 @@ twine upload -u peekabooav dist/*
 Check your work here https://pypi.org/project/PeekabooAV/.
 
 Note: Ensure that you have a clean workspace before building distributions, since any uncommited changes in your local workspace are included in the distribution.
+
+# Installer
+
+The [Installer](https://github.com/scVENUS/PeekabooAV-Installer) should get its own release corresponding to the new PeekabooAV release, *if required*.
+The rule is that point releases of both are independent.
+The Installer always installs the latest point release of the corresponding minor release.
+So as long as no changes to the Installer are required to be able to correctly install a new point release of PeekabooAV, no release is necessary.
+
+For new major or minor releases of PeekabooAV, a corresponding release of the Installer should be done.
+
+Checklist:
+- increase major or minor version in tag name in [`README.md`](https://github.com/scVENUS/PeekabooAV-Installer/blob/master/README.md) and [`pstrap.sh`](https://github.com/scVENUS/PeekabooAV-Installer/blob/master/pstrap.sh)
+- raise the pip version constraint in [`group_vars/all.yml`](https://github.com/scVENUS/PeekabooAV-Installer/blob/master/group_vars/all.yml#15) to the *next* minor release, e.g. 2.2 if minor relase 2.1 is the current (note and understand the less-than operator)
+- create and merge a PR with these changes
+- after merge, tag the new release on the main repo
+- author a new release as described for PeekabooAV above
