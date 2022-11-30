@@ -35,6 +35,11 @@ Felix Bauer, Sebastian Deiss, Christoph Herrmann
 
 ## Dissertations / Academic work ##
 
+* Ader, Benjamin (2022) - Binary File Visualization für die Erkennung verschiedener Dateitypen durch maschinelle Bildklassifikation
+* Mähner, Yannick (2022) - Open Source Malware Sandboxes
+* Zichler, Daniel (2022) - Bestimmung der Indicators of Compromise für einen gezielten Angriff
+* Stanke, Daniel (2022) - Erkennung schädlicher Aktionen durch das Windows Eventlog mit Sysmon
+* Vömel, Niklar (2022) - Malware Hunting im Hauptspeicher von Windows Systemen
 * Marquard, Wüst (2021) - Fighting malspam with rspamd
 * Bühler, Widmayer (2021) - Security Scan verschlüsselter E-Mail-Anhänge anhand aus dem Mailtext generierter Wortlisten
 * Dettmann (2020) - Angriffe mit Windows Management Instrumentation
